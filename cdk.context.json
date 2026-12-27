@@ -1,0 +1,5 @@
+{
+  "ssm:account=763423522158:parameterName=/my-portfolio/cognitouserpoolname:region=us-east-1": "cognito-entra-oidc-test-user-pool",
+  "ssm:account=763423522158:parameterName=/my-portfolio/cognitouserpoolid:region=us-east-1": "us-east-1_gEFtbgp4h",
+  "ssm:account=763423522158:parameterName=/my-portfolio/cognitouserpoolclientidentityprovider:region=us-east-1": "cognito-entra-oidc-test-id-pl"
+}
